@@ -78,7 +78,7 @@ The implementation includes two training phases:
 
 ```bash
 # Clone and run
-git clone https://github.com/tekaratzas/RustGPT.git 
+git clone https://github.com/Dhruvkhassa/Rustmain 
 cd RustGPT
 cargo run
 
